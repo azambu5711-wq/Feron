@@ -1,2 +1,2 @@
-# Feron Programming Language Official Repository
+# Feron Programming Language
 This is the official GitHub repository for the Feron programming language.
